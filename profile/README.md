@@ -56,4 +56,15 @@ open https://ipltracker.com
 open https://crichit.xyz
 ```
 
+### Pick a track
+
+New here? Pick a track, choose an issue and comment on it to claim it. [How to contribute](https://github.com/cricketlogic/.github/blob/main/CONTRIBUTING.md).
+
+- [Python core and tests](https://github.com/search?q=org%3Acricketlogic+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)
+- [No code: docs, data licence notes and write-ups](https://github.com/search?q=org%3Acricketlogic+is%3Aissue+is%3Aopen+label%3Adocumentation&type=issues)
+- [Integrations: packaging and connecting the engine to other tools](https://github.com/search?q=org%3Acricketlogic+is%3Aissue+is%3Aopen+label%3Aintegration&type=issues)
+- [Bigger pieces, after your first merge](https://github.com/search?q=org%3Acricketlogic+is%3Aissue+is%3Aopen+label%3A%22help+wanted%22&type=issues)
+
+---
+
 **[cricketlogic.net](https://cricketlogic.net)**
